@@ -20,3 +20,15 @@ deploymentTarget = "cloudrun"
 
 [agent]
 expertMode = true
+
+[workflows]
+runButton = "Run Currency Converter"
+
+[[workflows.workflow]]
+name = "Run Currency Converter"
+author = 34752070
+mode = "sequential"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "dotnet run"
